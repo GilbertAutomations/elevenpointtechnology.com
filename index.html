@@ -1,268 +1,349 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>11 Point Technology — Stronger training, smarter nutrition. Your data stays yours.</title>
-  <meta name="description" content="11 Point Technology builds privacy-first tools for strength training and nutrition. Your data stays on your device.">
-  <meta property="og:title" content="11 Point Technology">
-  <meta property="og:description" content="Stronger training, smarter nutrition. Privacy-first tools that keep your data on your device.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://elevenpointtechnology.com">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%F0%9F%A7%BA</text></svg>">
-  <style>
-    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      11 Point Technology — Stronger training, smarter nutrition. Your data
+      stays yours.
+    </title>
+    <meta
+      name="description"
+      content="11 Point Technology builds privacy-first tools for strength training and nutrition. Your data stays on your device."
+    />
+    <meta property="og:title" content="11 Point Technology" />
+    <meta
+      property="og:description"
+      content="Stronger training, smarter nutrition. Privacy-first tools that keep your data on your device."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://elevenpointtechnology.com" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%F0%9F%A7%BA</text></svg>"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
 
-    body {
-      background: #0F0F1E;
-      color: #e2e8f0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
-    }
+      body {
+        background: #0f0f1e;
+        color: #e2e8f0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        line-height: 1.6;
+      }
 
-    a { color: #e06a2c; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+      a {
+        color: #e06a2c;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
 
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
 
-    /* Header */
-    header {
-      padding: 1.25rem 0;
-      border-bottom: 1px solid rgba(224, 106, 44, 0.15);
-    }
+      /* Header */
+      header {
+        padding: 1.25rem 0;
+        border-bottom: 1px solid rgba(224, 106, 44, 0.15);
+      }
 
-    header .container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
+      header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
 
-    .logo {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: #e2e8f0;
-    }
+      .logo {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: #e2e8f0;
+      }
 
-    .logo .accent { color: #e06a2c; }
+      .logo .accent {
+        color: #e06a2c;
+      }
 
-    nav a {
-      margin-left: 1.5rem;
-      font-size: 0.95rem;
-      color: #e2e8f0;
-    }
+      nav a {
+        margin-left: 1.5rem;
+        font-size: 0.95rem;
+        color: #e2e8f0;
+      }
 
-    nav a:hover { color: #e06a2c; }
+      nav a:hover {
+        color: #e06a2c;
+      }
 
-    /* Hero */
-    .hero {
-      padding: 5rem 0 3rem;
-      text-align: center;
-    }
+      /* Hero */
+      .hero {
+        padding: 5rem 0 3rem;
+        text-align: center;
+      }
 
-    .hero h1 {
-      font-size: 2.5rem;
-      font-weight: 800;
-      line-height: 1.2;
-      margin-bottom: 1rem;
-    }
+      .hero h1 {
+        font-size: 2.5rem;
+        font-weight: 800;
+        line-height: 1.2;
+        margin-bottom: 1rem;
+      }
 
-    .hero h1 .accent { color: #e06a2c; }
+      .hero h1 .accent {
+        color: #e06a2c;
+      }
 
-    .hero p {
-      font-size: 1.15rem;
-      color: #94a3b8;
-      max-width: 540px;
-      margin: 0 auto;
-    }
+      .hero p {
+        font-size: 1.15rem;
+        color: #94a3b8;
+        max-width: 540px;
+        margin: 0 auto;
+      }
 
-    /* Product Card */
-    .product-card {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(224, 106, 44, 0.12);
-      border-radius: 12px;
-      padding: 2.5rem;
-      margin: 2rem 0 3rem;
-    }
+      /* Product Card */
+      .product-card {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(224, 106, 44, 0.12);
+        border-radius: 12px;
+        padding: 2.5rem;
+        margin: 2rem 0 3rem;
+      }
 
-    .product-header {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 1rem;
-    }
+      .product-header {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
 
-    .product-icon svg {
-      width: 48px;
-      height: 48px;
-    }
+      .product-icon svg {
+        width: 48px;
+        height: 48px;
+      }
 
-    .product-name {
-      font-size: 1.5rem;
-      font-weight: 700;
-    }
+      .product-name {
+        font-size: 1.5rem;
+        font-weight: 700;
+      }
 
-    .badge {
-      display: inline-block;
-      background: rgba(224, 106, 44, 0.15);
-      color: #e06a2c;
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 0.25rem 0.75rem;
-      border-radius: 999px;
-      margin-left: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
+      .badge {
+        display: inline-block;
+        background: rgba(224, 106, 44, 0.15);
+        color: #e06a2c;
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        margin-left: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
 
-    .product-card > p {
-      color: #94a3b8;
-      margin-bottom: 1.5rem;
-    }
+      .product-card > p {
+        color: #94a3b8;
+        margin-bottom: 1.5rem;
+      }
 
-    .features {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.6rem 2rem;
-      margin-bottom: 1.5rem;
-    }
+      .features {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.6rem 2rem;
+        margin-bottom: 1.5rem;
+      }
 
-    .features li {
-      list-style: none;
-      padding-left: 1.4rem;
-      position: relative;
-      font-size: 0.95rem;
-    }
+      .features li {
+        list-style: none;
+        padding-left: 1.4rem;
+        position: relative;
+        font-size: 0.95rem;
+      }
 
-    .features li::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 0.55rem;
-      width: 6px;
-      height: 6px;
-      background: #e06a2c;
-      border-radius: 50%;
-    }
+      .features li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.55rem;
+        width: 6px;
+        height: 6px;
+        background: #e06a2c;
+        border-radius: 50%;
+      }
 
-    .platform-note {
-      font-size: 0.95rem;
-      color: #94a3b8;
-      font-style: italic;
-    }
+      .platform-note {
+        font-size: 0.95rem;
+        color: #94a3b8;
+        font-style: italic;
+      }
 
-    /* About */
-    .about {
-      text-align: center;
-      padding: 2rem 0 3rem;
-      border-top: 1px solid rgba(224, 106, 44, 0.1);
-    }
+      /* About */
+      .about {
+        text-align: center;
+        padding: 2rem 0 3rem;
+        border-top: 1px solid rgba(224, 106, 44, 0.1);
+      }
 
-    .about h2 {
-      color: #e06a2c;
-      font-size: 1.25rem;
-      margin-bottom: 0.75rem;
-    }
+      .about h2 {
+        color: #e06a2c;
+        font-size: 1.25rem;
+        margin-bottom: 0.75rem;
+      }
 
-    .about p {
-      color: #94a3b8;
-      max-width: 520px;
-      margin: 0 auto;
-    }
+      .about p {
+        color: #94a3b8;
+        max-width: 520px;
+        margin: 0 auto;
+      }
 
-    /* Footer */
-    footer {
-      padding: 2rem 0;
-      border-top: 1px solid rgba(224, 106, 44, 0.1);
-      text-align: center;
-      font-size: 0.875rem;
-      color: #64748b;
-    }
+      /* Footer */
+      footer {
+        padding: 2rem 0;
+        border-top: 1px solid rgba(224, 106, 44, 0.1);
+        text-align: center;
+        font-size: 0.875rem;
+        color: #64748b;
+      }
 
-    footer span { margin: 0 0.75rem; }
+      footer span {
+        margin: 0 0.75rem;
+      }
 
-    /* Responsive */
-    @media (max-width: 600px) {
-      .hero h1 { font-size: 1.75rem; }
-      .hero p { font-size: 1rem; }
-      .features { grid-template-columns: 1fr; }
-      .product-card { padding: 1.5rem; }
-      nav a { margin-left: 1rem; font-size: 0.85rem; }
-      .logo { font-size: 1.1rem; }
-    }
-  </style>
-</head>
-<body>
-
-  <header>
-    <div class="container">
-      <div class="logo">11 <span class="accent">Point</span> Technology</div>
-      <nav>
-        <a href="#products">Products</a>
-        <a href="/privacy/">Privacy</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
+      /* Responsive */
+      @media (max-width: 600px) {
+        .hero h1 {
+          font-size: 1.75rem;
+        }
+        .hero p {
+          font-size: 1rem;
+        }
+        .features {
+          grid-template-columns: 1fr;
+        }
+        .product-card {
+          padding: 1.5rem;
+        }
+        nav a {
+          margin-left: 1rem;
+          font-size: 0.85rem;
+        }
+        .logo {
+          font-size: 1.1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
       <div class="container">
-        <h1>Build better habits.<br>Track real <span class="accent">progress.</span></h1>
-        <p>We build tools for strength training and nutrition that respect your privacy. No accounts, no cloud, no tracking. Your data stays on your device.</p>
+        <div class="logo">11 <span class="accent">Point</span> Technology</div>
+        <nav>
+          <a href="#products">Products</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
       </div>
-    </section>
+    </header>
 
-    <section id="products">
-      <div class="container">
-        <div class="product-card">
-          <div class="product-header">
-            <div class="product-icon">
-              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="2" y="2" width="44" height="44" rx="11" stroke="#e06a2c" stroke-width="2" opacity="0.5"/>
-                <text x="24" y="25" text-anchor="middle" dominant-baseline="central" font-family="Archivo, -apple-system, Segoe UI, Roboto, sans-serif" font-weight="900" font-size="30" fill="#e06a2c">&amp;</text>
-              </svg>
-            </div>
-            <div>
-              <span class="product-name">Stone &amp; Basket</span>
-              <span class="badge">Coming Soon</span>
-            </div>
-          </div>
-          <p>A strength training and nutrition tracker built for serious lifters who want to track real progress and own their data.</p>
-          <ul class="features">
-            <li>Workout logging with PR detection</li>
-            <li>Progressive overload tracking</li>
-            <li>Calorie &amp; macro tracking</li>
-            <li>50,000+ food offline database</li>
-            <li>Multi-exercise analytics charts</li>
-            <li>Momentum — progress at a glance</li>
-            <li>Weekly data exports</li>
-            <li>100% offline — your data stays local</li>
-          </ul>
-          <p class="platform-note">Available on Android. Free to use.</p>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>
+            Build better habits.<br />Track real
+            <span class="accent">progress.</span>
+          </h1>
+          <p>
+            We build tools for strength training and nutrition that respect your
+            privacy. No accounts, no cloud, no tracking. Your data stays on your
+            device.
+          </p>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="about">
+      <section id="products">
+        <div class="container">
+          <div class="product-card">
+            <div class="product-header">
+              <div class="product-icon">
+                <svg
+                  viewBox="0 0 48 48"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="44"
+                    height="44"
+                    rx="11"
+                    stroke="#e06a2c"
+                    stroke-width="2"
+                    opacity="0.5"
+                  />
+                  <text
+                    x="24"
+                    y="25"
+                    text-anchor="middle"
+                    dominant-baseline="central"
+                    font-family="Archivo, -apple-system, Segoe UI, Roboto, sans-serif"
+                    font-weight="900"
+                    font-size="30"
+                    fill="#e06a2c"
+                  >
+                    &amp;
+                  </text>
+                </svg>
+              </div>
+              <div>
+                <span class="product-name">Stone &amp; Basket</span>
+                <span class="badge">Coming Soon</span>
+              </div>
+            </div>
+            <p>
+              A strength training and nutrition tracker built for serious
+              lifters who want to track real progress and own their data.
+            </p>
+            <ul class="features">
+              <li>Workout logging with PR detection</li>
+              <li>Progressive overload tracking</li>
+              <li>Calorie &amp; macro tracking</li>
+              <li>50,000+ food offline database</li>
+              <li>Multi-exercise analytics charts</li>
+              <li>Momentum — progress at a glance</li>
+              <li>Weekly data exports</li>
+              <li>100% offline — your data stays local</li>
+            </ul>
+            <p class="platform-note">Available on Android. Free to use.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about">
+        <div class="container">
+          <h2>About</h2>
+          <p>
+            Founded by a controls developer who believes the best tools are the
+            ones that get out of your way.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
       <div class="container">
-        <h2>About</h2>
-        <p>Founded by a controls engineer who believes the best tools are the ones that get out of your way.</p>
+        <a href="/privacy/">Privacy Policy</a>
+        <span>&middot;</span>
+        <a href="mailto:james_r_gilbert@outlook.com">Contact</a>
+        <span>&middot;</span>
+        &copy; 2026 11 Point Technology
       </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <a href="/privacy/">Privacy Policy</a>
-      <span>&middot;</span>
-      <a href="mailto:james_r_gilbert@outlook.com">Contact</a>
-      <span>&middot;</span>
-      &copy; 2026 11 Point Technology
-    </div>
-  </footer>
-
-</body>
+    </footer>
+  </body>
 </html>
